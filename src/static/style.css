@@ -1,0 +1,9 @@
+body { font-family: system-ui, sans-serif; background: #eef0f4; margin: 0; display: flex; min-height: 100vh; align-items: center; justify-content: center; }
+.card { background: #fff; border-radius: 10px; padding: 28px 34px; box-shadow: 0 4px 18px rgba(0,0,0,.12); width: 560px; }
+.card.wide { width: 780px; }
+h1 { color: #0e7490; margin-top: 0; }
+.muted { color: #667; font-size: .9em; }
+table { border-collapse: collapse; width: 100%; margin: 10px 0; }
+th, td { border: 1px solid #d5dbe2; padding: 7px 10px; text-align: left; font-size: .92em; }
+th { background: #e0f2fe; }
+code { background: #ecfeff; padding: 1px 5px; border-radius: 4px; }

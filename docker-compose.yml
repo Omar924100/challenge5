@@ -1,0 +1,13 @@
+name: ctf05-payflow
+
+services:
+  web:
+    build: .
+    ports:
+      - "8005:5000"
+    restart: unless-stopped
+  audit:
+    build:
+      context: .
+      dockerfile: Dockerfile.internal
+    restart: unless-stopped

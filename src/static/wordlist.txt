@@ -1,0 +1,15 @@
+flowmaster
+payflow-secret
+bank2026
+finance2025
+dev-secret
+supersecret
+changeme
+default-key
+jwt-secret
+production-key
+stripe-key-2024
+payment2026
+money2025
+p4yfl0w
+s3cr3t
